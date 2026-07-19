@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Generated output files
+zoo_preprocessed.csv
+model_results.csv
+*.png
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Assignment docs (not code)
+*.docx
+
